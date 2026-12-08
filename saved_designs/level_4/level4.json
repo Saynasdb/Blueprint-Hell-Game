@@ -1,0 +1,114 @@
+{
+  "designName": "level4",
+  "level": 4,
+  "wires": [
+    {
+      "sourceSystemType": "SourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 60,
+        "y": 180
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "VPNNetworkSystem",
+      "destSystemPosition": {
+        "x": 320,
+        "y": 80
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "VPNNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 320,
+        "y": 80
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "SabotageNetworkSystem",
+      "destSystemPosition": {
+        "x": 500,
+        "y": 200
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "SourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 60,
+        "y": 180
+      },
+      "sourcePortIndex": 1,
+      "destSystemType": "SabotageNetworkSystem",
+      "destSystemPosition": {
+        "x": 500,
+        "y": 200
+      },
+      "destPortIndex": 1,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "SabotageNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 500,
+        "y": 200
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "NonSourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 700,
+        "y": 250
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "SabotageNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 500,
+        "y": 200
+      },
+      "sourcePortIndex": 1,
+      "destSystemType": "NonSourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 700,
+        "y": 250
+      },
+      "destPortIndex": 1,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "NonSourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 700,
+        "y": 250
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "SourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 60,
+        "y": 180
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": [
+        {
+          "x": 841.0,
+          "y": 413.0,
+          "maxRadius": 100.0
+        },
+        {
+          "x": 60.0,
+          "y": 389.0,
+          "maxRadius": 100.0
+        }
+      ]
+    }
+  ],
+  "savedTimestamp": 1758050170063
+}

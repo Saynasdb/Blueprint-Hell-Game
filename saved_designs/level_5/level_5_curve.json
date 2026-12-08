@@ -1,0 +1,196 @@
+{
+  "designName": "level_5_curve",
+  "level": 5,
+  "wires": [
+    {
+      "sourceSystemType": "SourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 50,
+        "y": 150
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "DistributeNetworkSystem",
+      "destSystemPosition": {
+        "x": 300,
+        "y": 100
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "SourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 50,
+        "y": 150
+      },
+      "sourcePortIndex": 1,
+      "destSystemType": "DistributeNetworkSystem",
+      "destSystemPosition": {
+        "x": 300,
+        "y": 250
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "DistributeNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 300,
+        "y": 250
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "MergeNetworkSystem",
+      "destSystemPosition": {
+        "x": 600,
+        "y": 250
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "DistributeNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 300,
+        "y": 250
+      },
+      "sourcePortIndex": 1,
+      "destSystemType": "MergeNetworkSystem",
+      "destSystemPosition": {
+        "x": 600,
+        "y": 250
+      },
+      "destPortIndex": 1,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "DistributeNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 300,
+        "y": 100
+      },
+      "sourcePortIndex": 2,
+      "destSystemType": "MergeNetworkSystem",
+      "destSystemPosition": {
+        "x": 600,
+        "y": 100
+      },
+      "destPortIndex": 2,
+      "color": "#00FFFF",
+      "bendPoints": [
+        {
+          "x": 531.0,
+          "y": 188.0,
+          "maxRadius": 100.0
+        },
+        {
+          "x": 565.0,
+          "y": 188.0,
+          "maxRadius": 100.0
+        }
+      ]
+    },
+    {
+      "sourceSystemType": "DistributeNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 300,
+        "y": 100
+      },
+      "sourcePortIndex": 1,
+      "destSystemType": "MergeNetworkSystem",
+      "destSystemPosition": {
+        "x": 600,
+        "y": 100
+      },
+      "destPortIndex": 1,
+      "color": "#00FFFF",
+      "bendPoints": [
+        {
+          "x": 531.0,
+          "y": 166.0,
+          "maxRadius": 100.0
+        }
+      ]
+    },
+    {
+      "sourceSystemType": "DistributeNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 300,
+        "y": 100
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "MergeNetworkSystem",
+      "destSystemPosition": {
+        "x": 600,
+        "y": 100
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "MergeNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 600,
+        "y": 100
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "NonSourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 1050,
+        "y": 175
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": [
+        {
+          "x": 894.0,
+          "y": 172.0,
+          "maxRadius": 100.0
+        }
+      ]
+    },
+    {
+      "sourceSystemType": "MergeNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 600,
+        "y": 250
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "NonSourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 1050,
+        "y": 175
+      },
+      "destPortIndex": 1,
+      "color": "#00FFFF",
+      "bendPoints": [
+        {
+          "x": 936.0,
+          "y": 530.0,
+          "maxRadius": 100.0
+        }
+      ]
+    },
+    {
+      "sourceSystemType": "NonSourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 1050,
+        "y": 175
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "SourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 50,
+        "y": 150
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    }
+  ],
+  "savedTimestamp": 1757861005092
+}

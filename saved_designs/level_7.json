@@ -1,0 +1,231 @@
+{
+  "designName": "level_7_comprehensive_test",
+  "level": 7,
+  "wires": [
+    {
+      "sourceSystemType": "SourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 50,
+        "y": 200
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "VPNNetworkSystem",
+      "destSystemPosition": {
+        "x": 200,
+        "y": 100
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "SourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 50,
+        "y": 200
+      },
+      "sourcePortIndex": 1,
+      "destSystemType": "DistributeNetworkSystem",
+      "destSystemPosition": {
+        "x": 200,
+        "y": 200
+      },
+      "destPortIndex": 0,
+      "color": "#64FF64",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "SourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 50,
+        "y": 200
+      },
+      "sourcePortIndex": 2,
+      "destSystemType": "SabotageNetworkSystem",
+      "destSystemPosition": {
+        "x": 200,
+        "y": 300
+      },
+      "destPortIndex": 0,
+      "color": "#FF8080",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "VPNNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 200,
+        "y": 100
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "SpyNetworkSystem",
+      "destSystemPosition": {
+        "x": 350,
+        "y": 100
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "DistributeNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 200,
+        "y": 200
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "AntiTrojanNetworkSystem",
+      "destSystemPosition": {
+        "x": 350,
+        "y": 200
+      },
+      "destPortIndex": 0,
+      "color": "#64FF64",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "DistributeNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 200,
+        "y": 200
+      },
+      "sourcePortIndex": 1,
+      "destSystemType": "AntiTrojanNetworkSystem",
+      "destSystemPosition": {
+        "x": 350,
+        "y": 200
+      },
+      "destPortIndex": 1,
+      "color": "#64FF64",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "SabotageNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 200,
+        "y": 300
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "SpyNetworkSystem",
+      "destSystemPosition": {
+        "x": 350,
+        "y": 100
+      },
+      "destPortIndex": 1,
+      "color": "#FF8080",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "SpyNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 350,
+        "y": 100
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "MergeNetworkSystem",
+      "destSystemPosition": {
+        "x": 500,
+        "y": 150
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "SpyNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 350,
+        "y": 100
+      },
+      "sourcePortIndex": 1,
+      "destSystemType": "MergeNetworkSystem",
+      "destSystemPosition": {
+        "x": 500,
+        "y": 150
+      },
+      "destPortIndex": 1,
+      "color": "#FF8080",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "AntiTrojanNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 350,
+        "y": 200
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "MergeNetworkSystem",
+      "destSystemPosition": {
+        "x": 500,
+        "y": 250
+      },
+      "destPortIndex": 0,
+      "color": "#64FF64",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "AntiTrojanNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 350,
+        "y": 200
+      },
+      "sourcePortIndex": 1,
+      "destSystemType": "MergeNetworkSystem",
+      "destSystemPosition": {
+        "x": 500,
+        "y": 250
+      },
+      "destPortIndex": 1,
+      "color": "#64FF64",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "MergeNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 500,
+        "y": 150
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "SourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 50,
+        "y": 200
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "MergeNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 500,
+        "y": 250
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "SourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 50,
+        "y": 200
+      },
+      "destPortIndex": 1,
+      "color": "#64FF64",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "SabotageNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 200,
+        "y": 300
+      },
+      "sourcePortIndex": 1,
+      "destSystemType": "SourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 50,
+        "y": 200
+      },
+      "destPortIndex": 2,
+      "color": "#FF8080",
+      "bendPoints": []
+    }
+  ],
+  "savedTimestamp": 1757901000000
+}

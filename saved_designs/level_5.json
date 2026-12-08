@@ -1,0 +1,135 @@
+{
+  "designName": "level_5_confidential_packets_test",
+  "level": 5,
+  "wires": [
+    {
+      "sourceSystemType": "SourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 80,
+        "y": 200
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "VPNNetworkSystem",
+      "destSystemPosition": {
+        "x": 280,
+        "y": 120
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "SourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 80,
+        "y": 200
+      },
+      "sourcePortIndex": 1,
+      "destSystemType": "SpyNetworkSystem",
+      "destSystemPosition": {
+        "x": 280,
+        "y": 280
+      },
+      "destPortIndex": 0,
+      "color": "#FF8080",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "VPNNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 280,
+        "y": 120
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "SpyNetworkSystem",
+      "destSystemPosition": {
+        "x": 480,
+        "y": 120
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "SpyNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 280,
+        "y": 280
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "SpyNetworkSystem",
+      "destSystemPosition": {
+        "x": 480,
+        "y": 120
+      },
+      "destPortIndex": 1,
+      "color": "#FF8080",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "SpyNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 480,
+        "y": 120
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "NonSourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 680,
+        "y": 200
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "SpyNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 480,
+        "y": 120
+      },
+      "sourcePortIndex": 1,
+      "destSystemType": "NonSourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 680,
+        "y": 200
+      },
+      "destPortIndex": 1,
+      "color": "#FF8080",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "NonSourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 680,
+        "y": 200
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "SourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 80,
+        "y": 200
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "NonSourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 680,
+        "y": 200
+      },
+      "sourcePortIndex": 1,
+      "destSystemType": "SourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 80,
+        "y": 200
+      },
+      "destPortIndex": 1,
+      "color": "#FF8080",
+      "bendPoints": []
+    }
+  ],
+  "savedTimestamp": 1757901000000
+}

@@ -1,0 +1,190 @@
+{
+  "designName": "test",
+  "level": 5,
+  "wires": [
+    {
+      "sourceSystemType": "SourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 100,
+        "y": 200
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "DistributeNetworkSystem",
+      "destSystemPosition": {
+        "x": 350,
+        "y": 200
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "DistributeNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 350,
+        "y": 200
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "NonSourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 600,
+        "y": 100
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": [
+        {
+          "x": 530.0,
+          "y": 330,
+          "maxRadius": 100.0
+        },
+        {
+          "x": 750,
+          "y": 330,
+          "maxRadius": 100.0
+        }
+      ]
+    },
+    {
+      "sourceSystemType": "NonSourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 600,
+        "y": 100
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "MergeNetworkSystem",
+      "destSystemPosition": {
+        "x": 850,
+        "y": 220
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": [
+        {
+          "x": 684.0,
+          "y": 170,
+          "maxRadius": 100.0
+        },
+        {
+          "x": 750,
+          "y": 170,
+          "maxRadius": 100.0
+        }
+      ]
+    },
+    {
+      "sourceSystemType": "DistributeNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 350,
+        "y": 200
+      },
+      "sourcePortIndex": 1,
+      "destSystemType": "NonSourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 600,
+        "y": 200
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "NonSourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 600,
+        "y": 200
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "MergeNetworkSystem",
+      "destSystemPosition": {
+        "x": 850,
+        "y": 220
+      },
+      "destPortIndex": 1,
+      "color": "#00FFFF",
+      "bendPoints": []
+    },
+    {
+      "sourceSystemType": "DistributeNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 350,
+        "y": 200
+      },
+      "sourcePortIndex": 2,
+      "destSystemType": "NonSourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 600,
+        "y": 300
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": [
+        {
+          "x": 530.0,
+          "y": 330,
+          "maxRadius": 100.0
+        },
+        {
+          "x": 750,
+          "y": 330,
+          "maxRadius": 100.0
+        }
+      ]
+    },
+    {
+      "sourceSystemType": "NonSourceNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 600,
+        "y": 300
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "MergeNetworkSystem",
+      "destSystemPosition": {
+        "x": 850,
+        "y": 220
+      },
+      "destPortIndex": 2,
+      "color": "#00FFFF",
+      "bendPoints": [
+        {
+          "x": 684.0,
+          "y": 330,
+          "maxRadius": 100.0
+        },
+        {
+          "x": 750,
+          "y": 330,
+          "maxRadius": 100.0
+        }
+      ]
+    },
+    {
+      "sourceSystemType": "MergeNetworkSystem",
+      "sourceSystemPosition": {
+        "x": 850,
+        "y": 220
+      },
+      "sourcePortIndex": 0,
+      "destSystemType": "SourceNetworkSystem",
+      "destSystemPosition": {
+        "x": 100,
+        "y": 200
+      },
+      "destPortIndex": 0,
+      "color": "#00FFFF",
+      "bendPoints": [
+        {
+          "x": 1043.0,
+          "y": 437.0,
+          "maxRadius": 100.0
+        },
+        {
+          "x": 96.0,
+          "y": 449.0,
+          "maxRadius": 100.0
+        }
+      ]
+    }
+  ],
+  "savedTimestamp": 1758040049454
+}
